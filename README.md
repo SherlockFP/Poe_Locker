@@ -2,8 +2,6 @@
 
 **Lockerv1 is a Windows visual optimization tool for Path of Exile and Path of Exile 2.** It lets you configure selected client-side visual patches, camera zoom and minimap options from a single interface. Reducing visual effects may improve clarity or performance depending on the scene and hardware; FPS gains are not guaranteed.
 
-![Lockerv1 interface](Images/screenshot.png)
-
 > **Account risk:** Grinding Gear Games' [Terms of Use](https://www.pathofexile.com/legal/terms-of-use-and-privacy-policy) prohibit modifying the game client or its data without permission. Using this tool can result in account action. Lockerv1 is an independent project and is not affiliated with or endorsed by Grinding Gear Games.
 
 ## Features
